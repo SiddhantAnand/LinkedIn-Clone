@@ -1,0 +1,14 @@
+spring.datasource.url=jdbc:postgresql://localhost:5432/linkedInUsers
+spring.datasource.username=your_db_username
+spring.datasource.password=your_db_password
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+
+server.port=9092
+server.servlet.context-path=/users
+
+# Must match the secret key configured in api-gateway
+jwt.secretKey=your_jwt_secret_key_here
+
+eureka.client.service-url.defaultZone=http://localhost:8761/eureka
